@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détail du produit – Boutique Élégance</title>
+  <meta name="description" content="Découvrez les détails, les tailles, les couleurs et le prix de cet article à la boutique Élégance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE (identique à l'accueil) ===== -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo" aria-label="Boutique Élégance, accueil">
+        <img src="images/logo.png" alt="Logo Boutique Élégance">
+      </a>
+
+      <form class="search-form" role="search" action="recherche.html" method="get">
+        <label for="search-input" class="visually-hidden">Rechercher un produit</label>
+        <input type="search" id="search-input" name="q" placeholder="Rechercher un produit, un mot-clé…">
+        <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+      </form>
+
+      <a href="panier.html" class="cart-link" aria-label="Voir le panier">
+        <span class="cart-icon" aria-hidden="true">🛍</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="vetements.html" class="active">Vêtements</a></li>
+        <li><a href="bijoux.html">Bijoux</a></li>
+        <li><a href="cosmetiques.html">Cosmétiques</a></li>
+        <li><a href="chaussures.html">Chaussures</a></li>
+        <li><a href="sacs.html">Sacs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== FIL D'ARIANE ===== -->
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="vetements.html" id="breadcrumb-category">Vêtements</a></li>
+        <li aria-current="page" id="breadcrumb-product">Robe élégante ivoire</li>
+      </ol>
+    </nav>
+
+    <!-- ===== FICHE PRODUIT ===== -->
+    <article class="product-detail" id="product-detail" data-id="vet-001" data-category="vetements" data-price="8000">
+
+      <!-- Galerie de photos -->
+      <section class="product-gallery" aria-label="Photos du produit">
+        <div class="gallery-main">
+          <img id="gallery-main-image" src="vetement-01.jpg" alt="Robe élégante ivoire à manches longues">
+        </div>
+        <ul class="gallery-thumbs" aria-label="Miniatures des photos">
+          <li>
+            <button type="button" class="thumb is-active" data-src="vetements-01.jpg" aria-label="Voir la photo 1">
+              <img src="vetements-01.jpg" alt="">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="thumb" data-src="vetements-01.jpg" aria-label="Voir la photo 2">
+              <img src="vetements-02.jpg" alt="">
+            </button>
+          </li>
+          <li>
+            <button type="button" class="thumb" data-src="vetements-01.jpg" aria-label="Voir la photo 3">
+              <img src="vetements-03.jpg" alt="">
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Informations produit -->
+      <div class="product-summary">
+        <h1 class="product-title" id="product-name">Robe élégante ivoire</h1>
+
+        <p class="product-price">
+          <span class="price" id="product-price">8 000 F</span>
+          <span class="price-promo" id="product-price-promo" hidden></span>
+        </p>
+
+        <p class="product-description" id="product-description">
+          Robe midi fluide en tissu léger, coupe droite et manches longues. Une pièce polyvalente pour le bureau comme pour les soirées.
+        </p>
+
+        <!-- Couleurs disponibles -->
+        <fieldset class="product-option" id="color-options">
+          <legend>Couleur</legend>
+          <div class="option-list">
+            <label class="color-swatch">
+              <input type="radio" name="color" value="Ivoire" checked>
+              <span class="swatch" style="background:#F8F1ED" aria-hidden="true"></span>
+              <span class="visually-hidden">Ivoire</span>
+            </label>
+            <label class="color-swatch">
+              <input type="radio" name="color" value="Nude">
+              <span class="swatch" style="background:#E8CFC8" aria-hidden="true"></span>
+              <span class="visually-hidden">Nude</span>
+            </label>
+            <label class="color-swatch">
+              <input type="radio" name="color" value="Vieux rose">
+              <span class="swatch" style="background:#B98283" aria-hidden="true"></span>
+              <span class="visually-hidden">Vieux rose</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Tailles disponibles -->
+        <fieldset class="product-option" id="size-options">
+          <legend>Taille</legend>
+          <div class="option-list">
+            <label class="size-option">
+              <input type="radio" name="size" value="S">
+              <span>S</span>
+            </label>
+            <label class="size-option">
+              <input type="radio" name="size" value="M" checked>
+              <span>M</span>
+            </label>
+            <label class="size-option">
+              <input type="radio" name="size" value="L">
+              <span>L</span>
+            </label>
+            <label class="size-option">
+              <input type="radio" name="size" value="XL">
+              <span>XL</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Sélecteur de quantité -->
+        <div class="quantity-selector">
+          <label for="quantity">Quantité</label>
+          <div class="quantity-control">
+            <button type="button" class="qty-btn" id="qty-minus" aria-label="Diminuer la quantité">−</button>
+            <input type="number" id="quantity" name="quantity" value="1" min="1" max="10" readonly>
+            <button type="button" class="qty-btn" id="qty-plus" aria-label="Augmenter la quantité">+</button>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="product-actions">
+          <button type="button" class="btn btn-primary btn-block add-to-cart" data-id="vet-001" id="add-to-cart-detail">Ajouter au panier</button>
+          <a href="vetements.html" class="btn btn-outline btn-block">Retour aux vêtements</a>
+        </div>
+
+        <p class="feedback" id="cart-feedback" role="status" aria-live="polite" hidden></p>
+
+        <!-- Caractéristiques -->
+        <section class="product-specs" aria-labelledby="specs-title">
+          <h2 id="specs-title">Caractéristiques</h2>
+          <dl>
+            <dt>Matière</dt>
+            <dd id="spec-material">Polyester fluide</dd>
+
+            <dt>Entretien</dt>
+            <dd id="spec-care">Lavage à la main, à l'envers</dd>
+
+            <dt>Origine</dt>
+            <dd id="spec-origin">À compléter</dd>
+
+            <dt>Référence</dt>
+            <dd id="spec-ref">vet-001</dd>
+          </dl>
+        </section>
+
+        <!-- Livraison et commande -->
+        <p class="product-note">
+          Commande transmise à la boutique par WhatsApp. Le paiement et la livraison se règlent directement avec la boutique.
+        </p>
+      </div>
+    </article>
+
+    <!-- ===== PRODUITS SIMILAIRES ===== -->
+    <section class="product-section section-secondary" aria-labelledby="similar-title">
+      <div class="section-head">
+        <h2 id="similar-title" class="section-title">Vous aimerez aussi</h2>
+      </div>
+
+      <div class="product-grid" id="similar-products">
+        <article class="product-card" data-id="vet-002" data-category="vetements" data-price="12000">
+          <a href="produit.html?id=vet-002" class="product-image-link">
+            <img src="vetements-02.jpg" alt="Ensemble pantalon et chemisier beige">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Ensemble pantalon et chemisier</h2>
+            <p class="product-price">
+              <span class="price">12 000 F</span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=vet-002" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="vet-002">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="vet-003" data-category="vetements" data-price="6500">
+          <a href="produit.html?id=vet-003" class="product-image-link">
+            <img src="vetements-03.jpg" alt="Jupe midi plissée rose poudré">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Jupe midi plissée</h2>
+            <p class="product-price">
+              <span class="price">6 500 F</span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=vet-003" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="vet-003">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="vet-007" data-category="vetements" data-price="9500">
+          <a href="produit.html?id=vet-007" class="product-image-link">
+            <img src="vetements-07.jpg" alt="Robe portefeuille vieux rose">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Robe portefeuille</h2>
+            <p class="product-price">
+              <span class="price">9 500 F</span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=vet-007" class="btn btn-outline">Voir le produit</a>
+  <button type="button" class="btn btn-primary add-to-cart" data-id="vet-007">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE (identique à l'accueil) ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Boutique Élégance</h2>
+        <p>Mode et beauté pour femmes.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <p>WhatsApp : <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p>Adresse : Cotonou</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Suivez-nous</h2>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1FvWy6edZM/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9C49FyJvsjX" aria-label="TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">© 2026 Boutique Élégance. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

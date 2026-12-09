@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sacs – Boutique Élégance</title>
+  <meta name="description" content="Sacs à main, sacs à bandoulière, sacs à dos et pochettes à la boutique Élégance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE (identique à l'accueil) ===== -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo" aria-label="Boutique Élégance, accueil">
+        <img src="images/logo.png" alt="Logo Boutique Élégance">
+      </a>
+
+      <form class="search-form" role="search" action="recherche.html" method="get">
+        <label for="search-input" class="visually-hidden">Rechercher un produit</label>
+        <input type="search" id="search-input" name="q" placeholder="Rechercher un produit, un mot-clé…">
+        <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+      </form>
+
+      <a href="panier.html" class="cart-link" aria-label="Voir le panier">
+        <span class="cart-icon" aria-hidden="true">🛍</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="vetements.html">Vêtements</a></li>
+        <li><a href="bijoux.html">Bijoux</a></li>
+        <li><a href="cosmetiques.html">Cosmétiques</a></li>
+        <li><a href="chaussures.html">Chaussures</a></li>
+        <li><a href="sacs.html" class="active" aria-current="page">Sacs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== FIL D'ARIANE ===== -->
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li aria-current="page">Sacs</li>
+      </ol>
+    </nav>
+
+    <!-- ===== EN-TÊTE DE CATÉGORIE ===== -->
+    <section class="category-header" aria-labelledby="category-title">
+      <h1 id="category-title">Sacs</h1>
+      <p class="category-description">Sacs à main, sacs à bandoulière, sacs à dos et pochettes pour accompagner chacune de vos journées.</p>
+    </section>
+
+    <!-- ===== RECHERCHE, FILTRES ET TRI ===== -->
+    <section class="catalog-tools" aria-label="Recherche, filtres et tri">
+
+      <form class="category-search" role="search" action="recherche.html" method="get">
+        <label for="category-search-input" class="visually-hidden">Rechercher dans les sacs</label>
+        <input type="search" id="category-search-input" name="q" placeholder="Rechercher dans les sacs…">
+      </form>
+
+      <form class="filters" id="filter-form">
+        <fieldset class="filter-price">
+          <legend>Prix (F CFA)</legend>
+          <label for="price-min" class="visually-hidden">Prix minimum</label>
+          <input type="number" id="price-min" name="min" min="0" step="500" placeholder="Min">
+          <span aria-hidden="true">–</span>
+          <label for="price-max" class="visually-hidden">Prix maximum</label>
+          <input type="number" id="price-max" name="max" min="0" step="500" placeholder="Max">
+        </fieldset>
+
+        <div class="sort">
+          <label for="sort-select">Trier par</label>
+          <select id="sort-select" name="sort">
+            <option value="new">Nouveautés</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix décroissant</option>
+          </select>
+        </div>
+
+        <button type="reset" class="btn btn-outline" id="reset-filters">Réinitialiser les filtres</button>
+      </form>
+
+      <p class="results-count" id="results-count" aria-live="polite">10 articles</p>
+    </section>
+
+    <!-- ===== GRILLE DE PRODUITS ===== -->
+    <section class="product-section" aria-label="Liste des sacs">
+      <div class="product-grid" id="category-products">
+
+        <article class="product-card" data-id="sac-001" data-category="sacs" data-price="6000" data-new="true">
+          <a href="produit.html?id=sac-001" class="product-image-link">
+            <img src="sacs-01.jpg" alt="Sac à main en cuir prune">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sac à main en cuir</h2>
+            <p class="product-price">
+              <span class="price">6 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-001" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-001">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-002" data-category="sacs" data-price="7500" data-new="false">
+          <a href="produit.html?id=sac-002" class="product-image-link">
+            <img src="sacs-02.jpg" alt="Sac cabas beige">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sac cabas beige</h2>
+            <p class="product-price">
+              <span class="price">7 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-002" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-002">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-003" data-category="sacs" data-price="5000" data-new="true">
+          <a href="produit.html?id=sac-003" class="product-image-link">
+            <img src="sacs-03.jpg" alt="Sac à bandoulière noir">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sac à bandoulière noir</h2>
+            <p class="product-price">
+              <span class="price">5 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-003" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-003">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-004" data-category="sacs" data-price="4500" data-new="false">
+          <a href="produit.html?id=sac-004" class="product-image-link">
+            <img src="sacs-04.jpg" alt="Pochette de soirée dorée">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Pochette de soirée dorée</h2>
+            <p class="product-price">
+              <span class="price">4 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-004" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-004">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-005" data-category="sacs" data-price="8500" data-new="true">
+          <a href="produit.html?id=sac-005" class="product-image-link">
+            <img src="sacs-05.jpg" alt="Sac à dos en cuir brun">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sac à dos en cuir</h2>
+            <p class="product-price">
+              <span class="price">8 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-005" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-005">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-006" data-category="sacs" data-price="6500" data-new="false">
+          <a href="produit.html?id=sac-006" class="product-image-link">
+            <img src="sacs-06.jpg" alt="Sac seau en toile nude">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sac seau nude</h2>
+            <p class="product-price">
+              <span class="price">6 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-006" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-006">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-007" data-category="sacs" data-price="3500" data-new="true">
+          <a href="produit.html?id=sac-007" class="product-image-link">
+            <img src="sacs-07.jpg" alt="Pochette en cuir vieux rose">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Pochette en cuir</h2>
+            <p class="product-price">
+              <span class="price">3 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-007" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-007">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-008" data-category="sacs" data-price="9000" data-new="false">
+          <a href="produit.html?id=sac-008" class="product-image-link">
+            <img src="sacs-08.jpg" alt="Sac porté épaule matelassé blanc">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sac matelassé épaule</h2>
+            <p class="product-price">
+              <span class="price">9 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-008" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-008">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-009" data-category="sacs" data-price="5500" data-new="false">
+          <a href="produit.html?id=sac-009" class="product-image-link">
+            <img src="sacs-09.jpg" alt="Petit sac bandoulière en raphia">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Petit sac en raphia</h2>
+            <p class="product-price">
+              <span class="price">5 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-009" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="sac-009">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="sac-010" data-category="sacs" data-price="10500" data-new="true">
+          <a href="produit.html?id=sac-010" class="product-image-link">
+ <img src="sacs-10.jpg" alt="Grand sac cabas marron glacé">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Grand sac cabas</h2>
+            <p class="product-price">
+              <span class="price">10 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=sac-010" class="btn btn-outline">Voir le produit</a>
+  <button type="button" class="btn btn-primary add-to-cart" data-id="sac-010">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="empty-state" hidden>Aucun article ne correspond à votre recherche.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE (identique à l'accueil) ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Boutique Élégance</h2>
+        <p>Mode et beauté pour femmes.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <p>WhatsApp : <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p>Adresse : Cotonou</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Suivez-nous</h2>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1FvWy6edZM/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9C49FyJvsjX" aria-label="TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">© 2026 Boutique Élégance. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

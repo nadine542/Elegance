@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique Élégance – Mode et beauté pour femmes</title>
+  <meta name="description" content="Découvrez les vêtements, bijoux, cosmétiques, chaussures et sacs de la boutique Élégance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo" aria-label="Boutique Élégance, accueil">
+        <img src="images/logo.png" alt="Logo Boutique Élégance">
+      </a>
+
+      <form class="search-form" role="search" action="recherche.html" method="get">
+        <label for="search-input" class="visually-hidden">Rechercher un produit</label>
+        <input type="search" id="search-input" name="q" placeholder="Rechercher un produit, un mot-clé…">
+        <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+      </form>
+
+      <a href="panier.html" class="cart-link" aria-label="Voir le panier">
+        <span class="cart-icon" aria-hidden="true">🛍</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="vetements.html">Vêtements</a></li>
+        <li><a href="bijoux.html">Bijoux</a></li>
+        <li><a href="cosmetiques.html">Cosmétiques</a></li>
+        <li><a href="chaussures.html">Chaussures</a></li>
+        <li><a href="sacs.html">Sacs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== BANNIÈRE PRINCIPALE ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-kicker">Nouvelle collection</p>
+        <h1 id="hero-title">L'élégance au quotidien</h1>
+        <p class="hero-text">Vêtements, bijoux, soins et accessoires sélectionnés pour la femme qui aime se sentir bien dans tout ce qu'elle porte.</p>
+        <a href="vetements.html" class="btn btn-primary">Découvrir la boutique</a>
+      </div>
+    </section>
+
+    <!-- ===== CATÉGORIES ===== -->
+    <section class="categories" aria-labelledby="categories-title">
+      <h2 id="categories-title" class="section-title">Nos catégories</h2>
+      <ul class="category-grid">
+        <li>
+          <a href="vetements.html" class="category-card">
+            <img src="vetements.jpg" alt="">
+            <span>Vêtements</span>
+          </a>
+        </li>
+        <li>
+          <a href="bijoux.html" class="category-card">
+            <img src="bijoux.jpg" alt="">
+            <span>Bijoux</span>
+          </a>
+        </li>
+        <li>
+          <a href="cosmetiques.html" class="category-card">
+            <img src="cosmetiques.jpg" alt="">
+            <span>Cosmétiques</span>
+          </a>
+        </li>
+        <li>
+          <a href="chaussures.html" class="category-card">
+            <img src="chaussures.jpg" alt="">
+            <span>Chaussures</span>
+          </a>
+        </li>
+        <li>
+          <a href="sacs.html" class="category-card">
+            <img src="sacs.jpg" alt="">
+            <span>Sacs</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== NOUVEAUTÉS ===== -->
+    <section class="product-section section-secondary" aria-labelledby="new-title">
+      <div class="section-head">
+        <h2 id="new-title" class="section-title">Nouveautés</h2>
+        <a href="nouveautes.html" class="section-link">Tout voir</a>
+      </div>
+
+      <div class="product-grid" id="new-products">
+        <!-- Carte produit (modèle) : les données seront injectées par le JavaScript (étape 3) -->
+        <article class="product-card" data-id="nv-001" data-category="vetements" data-price="8000">
+          <a href="produit.html?id=nv-001" class="product-image-link">
+            <img src="vetement-01.jpg" alt="Robe élégante ivoire">
+          </a>
+          <div class="product-info">
+            <h3 class="product-name">Robe élégante</h3>
+            <p class="product-price">
+              <span class="price">8 000 F</span>
+              <span class="price-promo" hidden>6 500 F</span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=nv-001" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="nv-001">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="nv-002" data-category="sacs" data-price="6000">
+          <a href="produit.html?id=nv-002" class="product-image-link">
+            <img src="sacs-01.jpg" alt="Sac à main en cuir prune">
+          </a>
+          <div class="product-info">
+            <h3 class="product-name">Sac à main</h3>
+            <p class="product-price">
+              <span class="price">6 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=nv-002" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="nv-002">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="nv-003" data-category="bijoux" data-price="1500">
+          <a href="produit.html?id=nv-003" class="product-image-link">
+            <img src="bijoux-01.jpg" alt="Collier fin doré">
+          </a>
+          <div class="product-info">
+            <h3 class="product-name">Collier fin</h3>
+            <p class="product-price">
+              <span class="price">1 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=nv-003" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="nv-003">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== NOS COUPS DE CŒUR ===== -->
+    <section class="product-section" aria-labelledby="favorites-title">
+      <div class="section-head">
+        <h2 id="favorites-title" class="section-title">Nos coups de cœur</h2>
+      </div>
+
+      <div class="product-grid" id="favorite-products">
+        <article class="product-card" data-id="cc-001" data-category="cosmetiques" data-price="4500">
+          <a href="produit.html?id=cc-001" class="product-image-link">
+            <img src="cosmetiques-01.jpg" alt="Sérum visage">
+          </a>
+          <div class="product-info">
+            <h3 class="product-name">Sérum éclat visage</h3>
+            <p class="product-price">
+              <span class="price">4 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cc-001" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cc-001">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cc-002" data-category="chaussures" data-price="9000">
+   <a href="produit.html?id=cc-002" class="product-image-link">
+  <img src="chaussures-01.jpg" alt="Sandales à talons nude">
+          </a>
+          <div class="product-info">
+            <h3 class="product-name">Sandales à talons</h3>
+            <p class="product-price">
+              <span class="price">9 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cc-002" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cc-002">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cc-003" data-category="vetements" data-price="12000">
+          <a href="produit.html?id=cc-003" class="product-image-link">
+            <img src="vetements-02.jpg" alt="Ensemble pantalon et chemisier">
+          </a>
+          <div class="product-info">
+            <h3 class="product-name">Ensemble pantalon et chemisier</h3>
+            <p class="product-price">
+              <span class="price">12 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cc-003" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cc-003">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SECTION PROMOTIONNELLE ===== -->
+    <section class="promo" aria-labelledby="promo-title">
+      <div class="promo-content">
+        <p class="promo-kicker">Offre spéciale</p>
+        <h2 id="promo-title">Jusqu'à -20 % sur une sélection</h2>
+        <p>Profitez de remises sur une sélection d'articles, pour une durée limitée.</p>
+        <a href="promotions.html" class="btn btn-primary">Voir les promotions</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Boutique Élégance</h2>
+        <p>Mode et beauté pour femmes.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <p>WhatsApp : <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p>Adresse : Cotonou</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Suivez-nous</h2>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1FvWy6edZM/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9C49FyJvsjX" aria-label="TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">© 2026 Boutique Élégance. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmétiques – Boutique Élégance</title>
+  <meta name="description" content="Soins du visage, maquillage, produits corporels et parfums à la boutique Élégance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE (identique à l'accueil) ===== -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo" aria-label="Boutique Élégance, accueil">
+        <img src="images/logo.png" alt="Logo Boutique Élégance">
+      </a>
+
+      <form class="search-form" role="search" action="recherche.html" method="get">
+        <label for="search-input" class="visually-hidden">Rechercher un produit</label>
+        <input type="search" id="search-input" name="q" placeholder="Rechercher un produit, un mot-clé…">
+        <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+      </form>
+
+      <a href="panier.html" class="cart-link" aria-label="Voir le panier">
+        <span class="cart-icon" aria-hidden="true">🛍</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="vetements.html">Vêtements</a></li>
+        <li><a href="bijoux.html">Bijoux</a></li>
+        <li><a href="cosmetiques.html" class="active" aria-current="page">Cosmétiques</a></li>
+        <li><a href="chaussures.html">Chaussures</a></li>
+        <li><a href="sacs.html">Sacs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== FIL D'ARIANE ===== -->
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li aria-current="page">Cosmétiques</li>
+      </ol>
+    </nav>
+
+    <!-- ===== EN-TÊTE DE CATÉGORIE ===== -->
+    <section class="category-header" aria-labelledby="category-title">
+      <h1 id="category-title">Cosmétiques</h1>
+      <p class="category-description">Soins du visage, maquillage, produits corporels et parfums pour prendre soin de soi au quotidien.</p>
+    </section>
+
+    <!-- ===== RECHERCHE, FILTRES ET TRI ===== -->
+    <section class="catalog-tools" aria-label="Recherche, filtres et tri">
+
+      <form class="category-search" role="search" action="recherche.html" method="get">
+        <label for="category-search-input" class="visually-hidden">Rechercher dans les cosmétiques</label>
+        <input type="search" id="category-search-input" name="q" placeholder="Rechercher dans les cosmétiques…">
+      </form>
+
+      <form class="filters" id="filter-form">
+        <fieldset class="filter-price">
+          <legend>Prix (F CFA)</legend>
+          <label for="price-min" class="visually-hidden">Prix minimum</label>
+          <input type="number" id="price-min" name="min" min="0" step="500" placeholder="Min">
+          <span aria-hidden="true">–</span>
+          <label for="price-max" class="visually-hidden">Prix maximum</label>
+          <input type="number" id="price-max" name="max" min="0" step="500" placeholder="Max">
+        </fieldset>
+
+        <div class="sort">
+          <label for="sort-select">Trier par</label>
+          <select id="sort-select" name="sort">
+            <option value="new">Nouveautés</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix décroissant</option>
+          </select>
+        </div>
+
+        <button type="reset" class="btn btn-outline" id="reset-filters">Réinitialiser les filtres</button>
+      </form>
+
+      <p class="results-count" id="results-count" aria-live="polite">10 articles</p>
+    </section>
+
+    <!-- ===== GRILLE DE PRODUITS ===== -->
+    <section class="product-section" aria-label="Liste des cosmétiques">
+      <div class="product-grid" id="category-products">
+
+        <article class="product-card" data-id="cos-001" data-category="cosmetiques" data-price="4500" data-new="true">
+          <a href="produit.html?id=cos-001" class="product-image-link">
+            <img src="cosmetiques-01.jpg" alt="Sérum éclat visage">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Sérum éclat visage</h2>
+            <p class="product-price">
+              <span class="price">4 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-001" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-001">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-002" data-category="cosmetiques" data-price="3000" data-new="false">
+          <a href="produit.html?id=cos-002" class="product-image-link">
+            <img src="cosmetiques-02.jpg" alt="Crème hydratante visage">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Crème hydratante visage</h2>
+            <p class="product-price">
+              <span class="price">3 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-002" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-002">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-003" data-category="cosmetiques" data-price="5500" data-new="true">
+          <a href="produit.html?id=cos-003" class="product-image-link">
+            <img src="cosmetiques-03.jpg" alt="Rouge à lèvres mat prune">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Rouge à lèvres mat</h2>
+            <p class="product-price">
+              <span class="price">5 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-003" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-003">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-004" data-category="cosmetiques" data-price="2500" data-new="false">
+          <a href="produit.html?id=cos-004" class="product-image-link">
+            <img src="cosmetiques-04.jpg" alt="Palette de fards à paupières nude">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Palette de fards nude</h2>
+            <p class="product-price">
+              <span class="price">2 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-004" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-004">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-005" data-category="cosmetiques" data-price="6500" data-new="true">
+          <a href="produit.html?id=cos-005" class="product-image-link">
+            <img src="cosmetiques-05.jpg" alt="Eau de parfum floral">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Eau de parfum floral</h2>
+            <p class="product-price">
+              <span class="price">6 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-005" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-005">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-006" data-category="cosmetiques" data-price="2000" data-new="false">
+          <a href="produit.html?id=cos-006" class="product-image-link">
+            <img src="cosmetiques-06.jpg" alt="Gommage corps au sucre">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Gommage corps au sucre</h2>
+            <p class="product-price">
+              <span class="price">2 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-006" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-006">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-007" data-category="cosmetiques" data-price="3500" data-new="true">
+          <a href="produit.html?id=cos-007" class="product-image-link">
+            <img src="cosmetiques-07.jpg" alt="Huile sèche pour le corps">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Huile sèche corps</h2>
+            <p class="product-price">
+              <span class="price">3 500 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-007" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-007">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-008" data-category="cosmetiques" data-price="1800" data-new="false">
+          <a href="produit.html?id=cos-008" class="product-image-link">
+            <img src="cosmetiques-08.jpg" alt="Mascara volume noir">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Mascara volume</h2>
+            <p class="product-price">
+              <span class="price">1 800 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-008" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-008">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+  
+        <article class="product-card" data-id="cos-009" data-category="cosmetiques" data-price="4000" data-new="false">
+          <a href="produit.html?id=cos-009" class="product-image-link">
+            <img src="cosmetiques-09.jpg" alt="Fond de teint fluide beige doré">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Fond de teint fluide</h2>
+            <p class="product-price">
+              <span class="price">4 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-009" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-009">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="cos-010" data-category="cosmetiques" data-price="7000" data-new="true">
+          <a href="produit.html?id=cos-010" class="product-image-link">
+            <img src="cosmetiques-10.jpg" alt="Coffret soin du visage">
+          </a>
+          <div class="product-info">
+            <h2 class="product-name">Coffret soin du visage</h2>
+            <p class="product-price">
+              <span class="price">7 000 F</span>
+              <span class="price-promo" hidden></span>
+            </p>
+            <div class="product-actions">
+              <a href="produit.html?id=cos-010" class="btn btn-outline">Voir le produit</a>
+              <button type="button" class="btn btn-primary add-to-cart" data-id="cos-010">Ajouter au panier</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="empty-state" hidden>Aucun article ne correspond à votre recherche.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE (identique à l'accueil) ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Boutique Élégance</h2>
+        <p>Mode et beauté pour femmes.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <p>WhatsApp : <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p>Adresse : Cotonou</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Suivez-nous</h2>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1FvWy6edZM/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9C49FyJvsjX" aria-label="TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">© 2026 Boutique Élégance. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

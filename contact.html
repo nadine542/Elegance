@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Boutique Élégance</title>
+  <meta name="description" content="Contactez la boutique Élégance par WhatsApp, téléphone ou email, et retrouvez-nous sur les réseaux sociaux.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE (identique à l'accueil) ===== -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo" aria-label="Boutique Élégance, accueil">
+        <img src="images/logo.png" alt="Logo Boutique Élégance">
+      </a>
+
+      <form class="search-form" role="search" action="recherche.html" method="get">
+        <label for="search-input" class="visually-hidden">Rechercher un produit</label>
+        <input type="search" id="search-input" name="q" placeholder="Rechercher un produit, un mot-clé…">
+        <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+      </form>
+
+      <a href="panier.html" class="cart-link" aria-label="Voir le panier">
+        <span class="cart-icon" aria-hidden="true">🛍</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="vetements.html">Vêtements</a></li>
+        <li><a href="bijoux.html">Bijoux</a></li>
+        <li><a href="cosmetiques.html">Cosmétiques</a></li>
+        <li><a href="chaussures.html">Chaussures</a></li>
+        <li><a href="sacs.html">Sacs</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== FIL D'ARIANE ===== -->
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li aria-current="page">Contact</li>
+      </ol>
+    </nav>
+
+    <!-- ===== EN-TÊTE DE PAGE ===== -->
+    <section class="category-header" aria-labelledby="contact-title">
+      <h1 id="contact-title">Contactez-nous</h1>
+      <p class="category-description">Une question sur un article, une taille ou une livraison ? Écrivez-nous ou appelez-nous directement.</p>
+    </section>
+
+    <!-- ===== COORDONNÉES ===== -->
+    <section class="contact-section" aria-labelledby="contact-info-title">
+      <h2 id="contact-info-title" class="section-title">Nos coordonnées</h2>
+
+      <ul class="contact-list">
+
+        <li class="contact-item">
+          <h3 class="contact-label">WhatsApp</h3>
+          <p>01 42 08 55 10</p>
+          <a href="https://wa.me/2290142085510" class="btn btn-primary" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+        </li>
+
+        <li class="contact-item">
+          <h3 class="contact-label">Téléphone</h3>
+          <p><a href="tel:+2290142085510">01 42 08 55 10</a></p>
+        </li>
+
+        <li class="contact-item">
+          <h3 class="contact-label">Email</h3>
+          <p><a href="mailto:nadineadjovi908@gmail.com">nadineadjovi908@gmail.com</a></p>
+        </li>
+
+        <li class="contact-item">
+          <h3 class="contact-label">Adresse</h3>
+          <p>Cotonou</p>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- ===== RÉSEAUX SOCIAUX ===== -->
+    <section class="social-section" aria-labelledby="social-title">
+      <h2 id="social-title" class="section-title">Suivez-nous</h2>
+      <ul class="social-links">
+        <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+        <li><a href="https://www.facebook.com/share/1FvWy6edZM/" aria-label="Facebook">Facebook</a></li>
+        <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9C49FyJvsjX" aria-label="TikTok">TikTok</a></li>
+      </ul>
+    </section>
+
+    <!-- ===== INFORMATIONS PRATIQUES ===== -->
+    <section class="info-section section-secondary" aria-labelledby="info-title">
+      <h2 id="info-title" class="section-title">Commander</h2>
+      <p>Les commandes se passent sur le site, puis s'envoient à la boutique par WhatsApp. Aucun paiement n'est demandé en ligne : le règlement et la livraison se conviennent directement avec la boutique.</p>
+      <p><a href="panier.html" class="btn btn-outline">Voir mon panier</a></p>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE (identique à l'accueil) ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Boutique Élégance</h2>
+        <p>Mode et beauté pour femmes.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <p>WhatsApp : <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p>Adresse :Cotonou</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Suivez-nous</h2>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg==" aria-label="Instagram">Instagram</a></li>
+  <li><a href="https://www.facebook.com/share/1FvWy6edZM/" aria-label="Facebook">Facebook</a></li>
+  
+          <li><a href="https://www.tiktok.com/@dianewebstudio?_r=1&_t=ZS-9C49FyJvsjX" aria-label="TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">© 2026 Boutique Élégance. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
